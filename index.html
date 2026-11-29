@@ -1,0 +1,109 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Movie World</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>MOVIE WORLD</h1>
+
+        <nav>
+            <div class="dropdown">
+                <button onclick="showHome()">Home ▼</button>
+                <div class="dropdown-content" id="homeMenu">
+                    <a href="#home">Home</a>
+                    <a href="#movies">Popular Movies</a>
+                    <a href="#about">About Us</a>
+                </div>
+            </div>
+
+            <div class="dropdown">
+                <button onclick="showMovies()">Movies ▼</button>
+                <div class="dropdown-content" id="movieMenu">
+                    <a href="#movies" onclick="searchCategory('Action')">Action</a>
+                    <a href="#movies" onclick="searchCategory('Comedy')">Comedy</a>
+                    <a href="#movies" onclick="searchCategory('Drama')">Drama</a>
+                    <a href="#movies" onclick="searchCategory('Sci-Fi')">Sci-Fi</a>
+                </div>
+            </div>
+        </nav>
+
+        <input type="text" id="searchBar"
+        placeholder="Search movies..." onkeyup="searchMovies()">
+
+    </header>
+
+    <section class="banner" id="home">
+        <h2>Unlimited Movies, Endless Entertainment</h2>
+        <p>Watch your favourite movies anytime!</p>
+        <a href="#movies">
+            <button>Explore Movies</button>
+        </a>
+    </section>
+
+    <h2 class="heading" id="movies">Popular Movies</h2>
+
+    <div class="movie-container" id="movieList">
+
+        <div class="movie-card" data-name="Avengers Endgame" data-category="Action">
+            <img src="https://image.tmdb.org/t/p/w500/or06FN3Dka5tukK1e9sl16pB3iy.jpg">
+            <h3>Avengers Endgame</h3>
+            <p>Action | 2019</p>
+            <button onclick="playMovie()">Play Now</button>
+        </div>
+
+        <div class="movie-card" data-name="Spider Man No Way Home" data-category="Action">
+            <img src="https://image.tmdb.org/t/p/w500/1g0dhYtq4irTY1GPXvft6k4YLjm.jpg">
+            <h3>Spider-Man</h3>
+            <p>Action | 2021</p>
+            <button onclick="playMovie()">Play Now</button>
+        </div>
+
+        <div class="movie-card" data-name="Joker" data-category="Drama">
+            <img src="https://image.tmdb.org/t/p/w500/udDclJoHjfjb8Ekgsd4FDteOkCU.jpg">
+            <h3>Joker</h3>
+            <p>Drama | 2019</p>
+            <button onclick="playMovie()">Play Now</button>
+        </div>
+
+        <div class="movie-card" data-name="The Batman" data-category="Action">
+            <img src="https://image.tmdb.org/t/p/w500/74xTEgt7R36Fpooo50r9T25onhq.jpg">
+            <h3>The Batman</h3>
+            <p>Action | 2022</p>
+            <button onclick="playMovie()">Play Now</button>
+        </div>
+
+        <div class="movie-card" data-name="Interstellar" data-category="Sci-Fi">
+            <img src="https://image.tmdb.org/t/p/w500/gEU2QniE6E77NI6lCU6MxlNBvIx.jpg">
+            <h3>Interstellar</h3>
+            <p>Sci-Fi | 2014</p>
+            <button onclick="playMovie()">Play Now</button>
+        </div>
+
+        <div class="movie-card" data-name="Home Alone" data-category="Comedy">
+            <img src="https://image.tmdb.org/t/p/w500/onTSipZ8R3bliBdKfPtsDuHTdlL.jpg">
+            <h3>Home Alone</h3>
+            <p>Comedy | 1990</p>
+            <button onclick="playMovie()">Play Now</button>
+        </div>
+
+    </div>
+
+    <section id="about">
+        <h2>About Movie World</h2>
+        <p>Movie World is a website created for movie lovers.
+        Explore different movies and enjoy entertainment.</p>
+    </section>
+
+    <footer>
+        <p>© 2026 Movie World | Made by a Beginner</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
